@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junk Mania | One Step Shop for Jewellery</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf6;
+    color: #333;
+}
+header {
+    background: #6a0572;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+nav {
+    background: #a4508b;
+    text-align: center;
+    padding: 12px;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.hero {
+    background: linear-gradient(to right, #d38312, #a83279);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: white;
+    color: #a83279;
+    font-weight: bold;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.contact {
+    background: #a83279;
+    color: white;
+    text-align: center;
+}
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+button {
+    padding: 12px;
+    background: #a83279;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 22px;
+    text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Junk Mania</h1>
+    <p>One Step Shop for Jewellery</p>
+    <p>Owner: Poushali Saha | 10+ Years of Experience</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Trendy, Elegant & Affordable Jewellery</h2>
+    <p>Delivery Available All Over West Bengal</p>
+    <a href="tel:8620005001" class="btn">Call to Order</a>
+</section>
+
+<section id="about">
+    <h2>About Junk Mania</h2>
+    <p>
+        Junk Mania is a trusted home-based jewellery business located in Kaikhali, Tetultala.
+        With over 10 years of industry experience, we offer a wide range of trendy,
+        traditional and designer jewellery collections for all occasions.
+    </p>
+</section>
+
+<section id="gallery">
+    <h2>Jewellery Collection</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a3e2c" alt="Necklace">
+        <img src="https://images.unsplash.com/photo-1588444650700-7b09bb6d8f64" alt="Earrings">
+        <img src="https://images.unsplash.com/photo-1603974372039-adc49044b6bd" alt="Bangles">
+        <img src="https://images.unsplash.com/photo-1588444650710-6b80d66e4fab" alt="Bridal Jewellery">
+    </div>
+</section>
+
+<section id="order">
+    <h2>Place an Online Order</h2>
+    <div class="card">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select required>
+                <option value="">Select Jewellery Type</option>
+                <option>Necklace</option>
+                <option>Earrings</option>
+                <option>Bangles</option>
+                <option>Bridal Set</option>
+                <option>Custom Jewellery</option>
+            </select>
+            <textarea rows="4" placeholder="Order Details / Quantity"></textarea>
+            <button type="submit">Submit Order</button>
+        </form>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> 8620005001</p>
+    <p><strong>Address:</strong> Kaikhali, Tetultala</p>
+    <p>Delivery Available All Over West Bengal</p>
+
+    <h3>Find Us on Map</h3>
+    <iframe 
+        src="https://maps.google.com/maps?q=tetultala%20narayanpur%20kaikhali&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+</section>
+
+<footer>
+    © 2026 Junk Mania | All Rights Reserved
+</footer>
+
+<a class="whatsapp" 
+   href="https://wa.me/918620005001?text=Hello%20Junk%20Mania%2C%20I%20want%20to%20place%20an%20order." 
+   target="_blank">
+   💬
+</a>
+
+</body>
+</html>
